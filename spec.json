@@ -1,0 +1,12 @@
+{
+  "repo": "dahahe1/omori",
+  "tagPrefix": "s",
+  "sources": [ { "github": "genizy/web-port", "ref": "main", "dir": "omori-fixed" } ],
+  "patch": {
+    "index.html": [
+      ["<base href=\"https://rawcdn.githack.com/genizy/web-port/5c578559bf738e50a13ce0ab05db778f925ad445/omori-fixed/\">", ""]
+    ]
+  },
+  "pages": ["index.html"],
+  "home": ["^(gamepad|nipplejs)\\.js$"]
+}
